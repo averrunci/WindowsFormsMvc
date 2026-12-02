@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -28,7 +28,7 @@ public class ListViewItemsSource<TItem> : ItemsSource<ListView, TItem>
     /// </summary>
     public Func<TItem, ObservableProperty<bool>>? CheckedSelector { get; set; }
 
-    private readonly List<ListViewItemContext<TItem>> listViewItemContexts = new();
+    private readonly List<ListViewItemContext<TItem>> listViewItemContexts = [];
 
     /// <summary>
     /// Initializes a new instance of the <see cref="ListViewItemsSource{TItem}"/> class.

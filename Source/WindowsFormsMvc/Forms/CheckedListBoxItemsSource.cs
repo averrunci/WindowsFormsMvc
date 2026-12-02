@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -154,7 +154,7 @@ public class CheckedListBoxItemsSource<TItem, TValue> : ValuedItemsSource<Checke
 {
     private readonly CheckStateContextFactory checkStateContextFactory;
 
-    private readonly List<CheckStateContext> checkStateContexts = new();
+    private readonly List<CheckStateContext> checkStateContexts = [];
 
     /// <summary>
     /// Initializes a new instance of the <see cref="CheckedListBoxItemsSource{TItem,TValue}"/> class

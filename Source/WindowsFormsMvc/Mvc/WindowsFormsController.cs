@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022-2023 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -83,7 +83,7 @@ public class WindowsFormsController : Component
     /// <summary>
     /// Gets the extensions.
     /// </summary>
-    protected static List<IWindowsFormsControllerExtension> Extensions { get; } = new();
+    protected static List<IWindowsFormsControllerExtension> Extensions { get; } = [];
 
     /// <summary>
     /// Gets or sets the finder to find a data context defined in a view.

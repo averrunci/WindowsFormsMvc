@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022-2023 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -131,7 +131,7 @@ public abstract class ItemsSource<TControl, TItem> where TControl : Control
     /// Gets the bound items.
     /// </summary>
     /// <returns>The bound items.</returns>
-    protected IList<TItem> GetItems() => items?.OfType<TItem>().ToList() ?? new List<TItem>();
+    protected IList<TItem> GetItems() => items?.OfType<TItem>().ToList() ?? [];
 
     private void InsertItems(int startIndex, IList<TItem> items)
     {
@@ -193,16 +193,16 @@ public abstract class ItemsSource<TControl, TItem> where TControl : Control
         switch (e.Action)
         {
             case NotifyCollectionChangedAction.Add:
-                if (IsValidNewItems(e)) InsertItems(e.NewStartingIndex, e.NewItems?.OfType<TItem>().ToList() ?? new List<TItem>());
+                if (IsValidNewItems(e)) InsertItems(e.NewStartingIndex, e.NewItems?.OfType<TItem>().ToList() ?? []);
                 break;
             case NotifyCollectionChangedAction.Remove:
-                if (IsValidOldItems(e)) RemoveItems(e.OldStartingIndex, e.OldItems?.OfType<TItem>().ToList() ?? new List<TItem>());
+                if (IsValidOldItems(e)) RemoveItems(e.OldStartingIndex, e.OldItems?.OfType<TItem>().ToList() ?? []);
                 break;
             case NotifyCollectionChangedAction.Move:
-                if (IsValidMoveItems(e)) MoveItems(e.NewStartingIndex, e.OldStartingIndex, e.NewItems?.OfType<TItem>().ToList() ?? new List<TItem>());
+                if (IsValidMoveItems(e)) MoveItems(e.NewStartingIndex, e.OldStartingIndex, e.NewItems?.OfType<TItem>().ToList() ?? []);
                 break;
             case NotifyCollectionChangedAction.Replace:
-                if (IsValidReplaceItems(e)) ReplaceItems(e.NewStartingIndex, e.NewItems?.OfType<TItem>().ToList() ?? new List<TItem>(), e.OldItems?.OfType<TItem>().ToList() ?? new List<TItem>());
+                if (IsValidReplaceItems(e)) ReplaceItems(e.NewStartingIndex, e.NewItems?.OfType<TItem>().ToList() ?? [], e.OldItems?.OfType<TItem>().ToList() ?? []);
                 break;
             case NotifyCollectionChangedAction.Reset:
                 ClearAllItems();

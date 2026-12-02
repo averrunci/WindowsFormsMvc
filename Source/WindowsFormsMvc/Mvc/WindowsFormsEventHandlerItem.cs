@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -50,7 +50,7 @@ public sealed class WindowsFormsEventHandlerItem : EventHandlerItem<Component>
     /// </param>
     protected override void AddEventHandler(Component element, Delegate handler, bool handledEventsToo)
     {
-        eventInfo?.AddMethod?.Invoke(element, new object[] { handler });
+        eventInfo?.AddMethod?.Invoke(element, [handler]);
     }
 
     /// <summary>
@@ -60,6 +60,6 @@ public sealed class WindowsFormsEventHandlerItem : EventHandlerItem<Component>
     /// <param name="handler">The event handler to remove.</param>
     protected override void RemoveEventHandler(Component element, Delegate handler)
     {
-        eventInfo?.RemoveMethod?.Invoke(element, new object[] { handler });
+        eventInfo?.RemoveMethod?.Invoke(element, [handler]);
     }
 }

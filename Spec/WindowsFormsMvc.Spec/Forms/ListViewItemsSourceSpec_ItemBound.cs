@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -22,7 +22,7 @@ class ListViewItemsSourceSpec_ItemBound : ItemsSourceSpecContext<ListView, TestI
     [Example("ItemBound event")]
     void Ex11()
     {
-        Given("items", () => Items = new ObservableCollection<TestItem>(InitialItems = CreateInitialItems().ToArray()));
+        Given("items", () => Items = [.. InitialItems = CreateInitialItems().ToArray()]);
         Given("a ItemsSource", () =>
         {
             ItemsSource = CreateItemsSource();
