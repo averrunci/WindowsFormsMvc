@@ -25,7 +25,7 @@
     <ProjectReference Include="..\..\Source\WindowsFormsMvc\WindowsFormsMvc.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Carna" Version="3.0.0">
+    <PackageReference Include="Carna" Version="4.0.0">
       <IncludeAssets>compile</IncludeAssets>
     </PackageReference>
     <PackageReference Include="NSubstitute" Version="5.3.0" />
