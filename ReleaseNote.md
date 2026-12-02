@@ -23,7 +23,7 @@
 - Change to return without throwing an exception when ItemsSource has not bound any items yet.
 - Change to bind after unbinding when BoundPropertyBinding has already bound another.
 - Change to bind after unbinding when ObservablePropertyBinding has already bound another.
-- Change to be able to user the DataContext property and the DataContextChanged event of the Control.
+- Change to be able to use the DataContext property and the DataContextChanged event of the Control.
 
 ## v3.3.0
 
@@ -67,7 +67,7 @@
 - Change Charites version to 2.0.0.
 - Change Charites.Bindings version to 2.0.0.
 - Enable Nullable reference types.
-- Change to prefer to resolve parameters with the specified resolver when they are resolved by dependecies.
+- Change to prefer to resolve parameters with the specified resolver when they are resolved by dependencies.
 
 ## v2.1.1
 
