@@ -24,7 +24,7 @@ class CheckedListBoxItemsSourceSpec_NullableBooleanCheckedMemberSpecified : Item
             );
 
     protected override IEnumerable<TestItem> CreateInitialItems()
-        => Enumerable.Range(0, 5).Select(index => new TestItem($"Item {index + 1}", index % 3 == 0 ? true : index % 3 == 1 ? false : new bool?()));
+        => Enumerable.Range(0, 5).Select(index => new TestItem($"Item {index + 1}", index % 3 == 0 ? true : index % 3 == 1 ? false : null));
 
     [Example("Updates the change of the check state of the checked list box to the items source")]
     void Ex11()

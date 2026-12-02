@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -10,7 +10,7 @@ internal static class CheckStateExtensions
         => @this == CheckState.Checked;
 
     public static bool? ToNullableOfBoolean(this CheckState @this)
-        => @this == CheckState.Indeterminate ? new bool?() : @this.ToBoolean();
+        => @this == CheckState.Indeterminate ? null : @this.ToBoolean();
 
     public static CheckState ToCheckState(this bool @this)
         => @this ? CheckState.Checked : CheckState.Unchecked;
