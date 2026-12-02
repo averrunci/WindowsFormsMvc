@@ -164,6 +164,7 @@ public class WindowsFormsController : Component
     /// <summary>
     /// Gets or sets the view controlled by a controller.
     /// </summary>
+    [DefaultValue(null)]
     public Control? View
     {
         get => view;
