@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022-2023 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -24,7 +24,7 @@ class WindowsFormsControllerSpec_WindowsFormsControllerExtension : FixtureSteppa
 
     WindowsFormsController WindowsFormsController { get; } = new();
     TestDataContexts.TestDataContext DataContext { get; } = new();
-    TestWindowsFormsControllers.TestWindowsFormsController Controller { get; set; } = default!;
+    TestWindowsFormsControllers.TestWindowsFormsController Controller { get; set; } = null!;
 
     public void Dispose()
     {

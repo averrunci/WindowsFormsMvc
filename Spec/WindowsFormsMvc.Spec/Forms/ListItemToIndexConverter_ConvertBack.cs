@@ -29,18 +29,18 @@ class ListItemToIndexConverter_ConvertBack : FixtureSteppable
     [Example("When the index that is lower than 0 is specified")]
     void Ex02()
     {
-        Expect("converted value should be default", () => Converter.ConvertBack(-1) == default);
+        Expect("converted value should be default", () => Converter.ConvertBack(-1) == null);
     }
 
     [Example("When the index that is equal to the list count is specified")]
     void Ex03()
     {
-        Expect("converted value should be default", () => Converter.ConvertBack(Items.Length) == default);
+        Expect("converted value should be default", () => Converter.ConvertBack(Items.Length) == null);
     }
 
     [Example("When the index that is greater than the list count is specified")]
     void Ex04()
     {
-        Expect("converted value should be default", () => Converter.ConvertBack(Items.Length + 1) == default);
+        Expect("converted value should be default", () => Converter.ConvertBack(Items.Length + 1) == null);
     }
 }

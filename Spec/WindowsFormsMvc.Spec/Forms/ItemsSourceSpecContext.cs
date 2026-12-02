@@ -9,10 +9,10 @@ namespace Charites.Windows.Forms;
 
 abstract class ItemsSourceSpecContext<TControl, TItem> : FixtureSteppable where TControl : Control
 {
-    protected ItemsSource<TControl, TItem> ItemsSource { get; set; } = default!;
+    protected ItemsSource<TControl, TItem> ItemsSource { get; set; } = null!;
 
-    protected TestItem[] InitialItems { get; set; } = default!;
-    protected ObservableCollection<TestItem> Items { get; set; } = default!;
+    protected TestItem[] InitialItems { get; set; } = null!;
+    protected ObservableCollection<TestItem> Items { get; set; } = null!;
 
     protected abstract ItemsSource<TControl, TItem> CreateItemsSource();
     protected abstract bool AssertControlItems(IList<TestItem> items);

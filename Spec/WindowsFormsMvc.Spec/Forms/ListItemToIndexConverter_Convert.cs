@@ -35,6 +35,6 @@ class ListItemToIndexConverter_Convert : FixtureSteppable
     [Example("When the item that is default value is specified")]
     void Ex03()
     {
-        Expect("converted value should be -1", () => Converter.Convert(default) == -1);
+        Expect("converted value should be -1", () => Converter.Convert(null) == -1);
     }
 }

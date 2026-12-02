@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -12,8 +12,8 @@ class WindowsFormsControllerSpec_UnhandledException : FixtureSteppable, IDisposa
 {
     WindowsFormsController WindowsFormsController { get; } = new();
 
-    object Controller { get; set; } = default!;
-    TestControls.TestControl Control { get; set; } = default!;
+    object Controller { get; set; } = null!;
+    TestControls.TestControl Control { get; set; } = null!;
 
     Exception? UnhandledException { get; set; }
     bool HandledException { get; set; }

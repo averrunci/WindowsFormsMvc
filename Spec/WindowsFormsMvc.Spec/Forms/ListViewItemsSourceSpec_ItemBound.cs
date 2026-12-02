@@ -14,7 +14,7 @@ class ListViewItemsSourceSpec_ItemBound : ItemsSourceSpecContext<ListView, TestI
     ListView ListView { get; } = new();
 
     ListViewItemBoundEventHandler<TestItem> ItemBoundHandler { get; } = Substitute.For<ListViewItemBoundEventHandler<TestItem>>();
-    TestItem Item { get; set; } = default!;
+    TestItem Item { get; set; } = null!;
 
     protected override ItemsSource<ListView, TestItem> CreateItemsSource() => new ListViewItemsSource<TestItem>(ListView);
     protected override bool AssertControlItems(IList<TestItem> items) => ListView.Items.Count == items.Count;

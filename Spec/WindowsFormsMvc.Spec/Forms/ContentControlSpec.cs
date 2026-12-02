@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022-2023 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -17,7 +17,7 @@ class ContentControlSpec : FixtureSteppable
     TestDataContexts.DerivedTestContent DerivedContent { get; } = new();
     TestDataContexts.EmptyContent EmptyContent { get; } = new();
 
-    TestControls.TestControl ContentView { get; set; } = default!;
+    TestControls.TestControl ContentView { get; set; } = null!;
 
     [Example("When the view type is not specified")]
     void Ex01()

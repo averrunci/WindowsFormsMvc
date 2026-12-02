@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022-2023 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -13,8 +13,8 @@ class WindowsFormsControllerSpec_AttachingAndDetachingController : FixtureSteppa
 {
     WindowsFormsController WindowsFormsController { get; } = new();
 
-    object DataContext { get; set; } = default!;
-    TestControls.TestControl View { get; set; } = default!;
+    object DataContext { get; set; } = null!;
+    TestControls.TestControl View { get; set; } = null!;
 
     [Example("Attaches a controller when the view that has the DataContextSource is set")]
     [Sample(Source = typeof(AttachingControllersSampleDataSource))]
@@ -190,7 +190,7 @@ class WindowsFormsControllerSpec_AttachingAndDetachingController : FixtureSteppa
     {
         var loadEventHandler = Substitute.For<Action>();
         var clickEventHandler = Substitute.For<Action>();
-        TestWindowsFormsControllers.TestDisposableWindowsFormsController controller = default!;
+        TestWindowsFormsControllers.TestDisposableWindowsFormsController controller = null!;
 
         Given("a view that contains the data context", () => View = new TestControls.TestControl { Name = "Control", DataContext = new TestDataContexts.TestDisposableDataContext() });
         When("the view is set to the WindowsFormsController", () =>
@@ -287,7 +287,7 @@ class WindowsFormsControllerSpec_AttachingAndDetachingController : FixtureSteppa
     void Ex07()
     {
         var loadEventHandler = Substitute.For<Action>();
-        TestWindowsFormsControllers.TestWindowsFormsController controller = default!;
+        TestWindowsFormsControllers.TestWindowsFormsController controller = null!;
 
         Given("a controller", () => controller = new TestWindowsFormsControllers.TestWindowsFormsController { LoadAssertionHandler = loadEventHandler });
         When("the Load event is raised using the EventHandlerBase", () =>
@@ -302,7 +302,7 @@ class WindowsFormsControllerSpec_AttachingAndDetachingController : FixtureSteppa
     void Ex08()
     {
         var loadEventHandler = Substitute.For<Action>();
-        TestWindowsFormsControllers.TestWindowsFormsControllerAsync controller = default!;
+        TestWindowsFormsControllers.TestWindowsFormsControllerAsync controller = null!;
 
         Given("a controller", () => controller = new TestWindowsFormsControllers.TestWindowsFormsControllerAsync { LoadAssertionHandler = loadEventHandler });
         When("the Load event is raised asynchronously using the EventHandlerBase", async () =>
@@ -318,7 +318,7 @@ class WindowsFormsControllerSpec_AttachingAndDetachingController : FixtureSteppa
     {
         var loadEventHandler = Substitute.For<Action>();
         var clickEventHandler = Substitute.For<Action>();
-        TestWindowsFormsControllers.TestDisposableWindowsFormsController controller = default!;
+        TestWindowsFormsControllers.TestDisposableWindowsFormsController controller = null!;
 
         Given("a view that contains the data context", () => View = new TestControls.TestControl { Name = "Control", DataContext = new TestDataContexts.TestDisposableDataContext() });
         When("the view is set to the WindowsFormsController", () =>
