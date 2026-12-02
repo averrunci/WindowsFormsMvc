@@ -1,5 +1,13 @@
 # Release note
 
+## v5.0.0
+
+### Changes
+
+- Change the target framework version to .NET 10.0.
+- Change Charites version to 4.0.0.
+- Change Charites.Bindings version to 4.0.0.
+
 ## v4.2.0
 
 ### Change
