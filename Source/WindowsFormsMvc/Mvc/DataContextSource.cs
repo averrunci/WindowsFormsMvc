@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -23,17 +23,16 @@ public class DataContextSource : Component
     [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
     public object? Value
     {
-        get => value;
+        get;
         set
         {
-            if (this.value == value) return;
+            if (field == value) return;
 
-            var e = new DataContextChangedEventArgs(this.value, value);
-            this.value = value;
+            var e = new DataContextChangedEventArgs(field, value);
+            field = value;
             OnDataContextChanged(e);
         }
     }
-    private object? value;
 
     /// <summary>
     /// Initializes a new instance of the <see cref="DataContextSource"/> class.
