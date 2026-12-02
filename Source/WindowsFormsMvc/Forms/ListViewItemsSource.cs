@@ -142,7 +142,7 @@ public class ListViewItemsSource<TItem> : ItemsSource<ListView, TItem>
 
     private void OnListViewItemChecked(object? sender, ItemCheckedEventArgs e)
     {
-        if (CheckedSelector is not null) CheckedSelector(GetItems()[e.Item.Index]).Value = e.Item.Checked;
+        CheckedSelector?.Invoke(GetItems()[e.Item.Index]).Value = e.Item.Checked;
 
         if (CheckedMember is not null)
         {

@@ -401,9 +401,9 @@ public class CheckedListBoxItemsSource<TItem, TValue> : ValuedItemsSource<Checke
         /// <param name="newCheckState">The check state to set.</param>
         public void SetCheckState(CheckState newCheckState)
         {
-            if (booleanCheckedValue is not null) booleanCheckedValue.Value = newCheckState.ToBoolean();
-            if (nullableOfBooleanCheckedValue is not null) nullableOfBooleanCheckedValue.Value = newCheckState.ToNullableOfBoolean();
-            if (checkState is not null) checkState.Value = newCheckState;
+            booleanCheckedValue?.Value = newCheckState.ToBoolean();
+            nullableOfBooleanCheckedValue?.Value = newCheckState.ToNullableOfBoolean();
+            checkState?.Value = newCheckState;
         }
 
         /// <summary>
