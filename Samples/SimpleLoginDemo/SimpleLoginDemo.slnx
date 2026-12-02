@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../../Source/WindowsFormsMvc/WindowsFormsMvc.csproj" />
+  <Project Path="SimpleLoginDemo.Adapter/SimpleLoginDemo.Adapter.csproj" />
+  <Project Path="SimpleLoginDemo.Core/SimpleLoginDemo.Core.csproj" />
+  <Project Path="SimpleLoginDemo.Presentation.Spec/SimpleLoginDemo.Presentation.Spec.csproj" />
+  <Project Path="SimpleLoginDemo.Presentation/SimpleLoginDemo.Presentation.csproj" />
+  <Project Path="SimpleLoginDemo/SimpleLoginDemo.csproj" />
+</Solution>
