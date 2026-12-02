@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Source/WindowsFormsMvc/WindowsFormsMvc.csproj" />
+  <Project Path="Spec/WindowsFormsMvc.Spec/WindowsFormsMvc.Spec.csproj" />
+</Solution>
