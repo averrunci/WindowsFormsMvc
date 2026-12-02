@@ -34,6 +34,6 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Charites" Version="4.0.0" />
-    <PackageReference Include="Charites.Bindings" Version="3.0.0" />
+    <PackageReference Include="Charites.Bindings" Version="4.0.0" />
   </ItemGroup>
 </Project>
