@@ -133,7 +133,7 @@ public class ObservablePropertyBindings
         => BindTwoWay(new ObservablePropertyBinding<TSource, TTarget>(observableProperty, control, controlPropertyName, converter, backConverter));
 
     /// <summary>
-    /// Binds the values in two way direction using the specified <see cref="IObservablePropertyBinding"/>.
+    /// Binds the values in two-way direction using the specified <see cref="IObservablePropertyBinding"/>.
     /// </summary>
     /// <param name="binding">
     /// The <see cref="IObservablePropertyBinding"/> that is used to bind the value.

@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -7,7 +7,7 @@ using System.Reflection;
 namespace Charites.Windows.Mvc;
 
 /// <summary>
-/// Provides the function to find a type of a view that is associated with a content.
+/// Provides the function to find a type of view that is associated with a content.
 /// </summary>
 /// <remarks>
 /// The type of the view is searched using the type of the content, the base type of the content,
@@ -16,14 +16,14 @@ namespace Charites.Windows.Mvc;
 public class ContentViewTypeFinder : IContentViewTypeFinder
 {
     /// <summary>
-    /// Finds a type of a view that is associated with the specified content.
+    /// Finds a type of view that is associated with the specified content.
     /// </summary>
     /// <param name="content">The content with which the view is associated.</param>
     /// <returns>The type of the view that is associated with the specified content.</returns>
     protected virtual Type? FindContentViewType(object content) => FindContentViewType(content.GetType());
 
     /// <summary>
-    /// Finds a type of a view that is associated with the specified type of the content.
+    /// Finds a type of view that is associated with the specified type of the content.
     /// </summary>
     /// <param name="contentType">The type of the content with which the view is associated.</param>
     /// <returns>The type of the view that is associated with the specified type of the content.</returns>

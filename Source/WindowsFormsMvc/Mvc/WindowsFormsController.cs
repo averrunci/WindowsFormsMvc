@@ -66,12 +66,12 @@ public class WindowsFormsController : Component
     private static IWindowsFormsControlKeyFinder defaultControlKeyFinder = new WindowsFormsControlKeyFinder();
 
     /// <summary>
-    /// Gets or sets the default injector to inject a elements in a view to a controller.
+    /// Gets or sets the default injector to inject an elements in a view to a controller.
     /// </summary>
     public static IWindowsFormsControlInjector DefaultControlInjector { get; set; } = new WindowsFormsControlInjector(DefaultControlFinder);
 
     /// <summary>
-    /// Gets or sets the default finder to find a type of a controller that controls a view.
+    /// Gets or sets the default finder to find a type of controller that controls a view.
     /// </summary>
     public static IWindowsFormsControllerTypeFinder DefaultControllerTypeFinder { get; set; } = new WindowsFormsControllerTypeFinder(DefaultControlKeyFinder, DefaultDataContextFinder);
 
@@ -148,7 +148,7 @@ public class WindowsFormsController : Component
     public IWindowsFormsControlInjector ControlInjector { get; set; } = DefaultControlInjector;
 
     /// <summary>
-    /// Gets or sets the finder to find a type of a controller that controls a view.
+    /// Gets or sets the finder to find a type of controller that controls a view.
     /// </summary>
     [Browsable(false)]
     [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -315,7 +315,7 @@ public class WindowsFormsController : Component
     protected void EnsureControlInjector() => ControlInjector = new WindowsFormsControlInjector(ControlFinder);
 
     /// <summary>
-    /// Ensures the finder to find a type of a controller.
+    /// Ensures the finder to find a type of controller.
     /// </summary>
     protected void EnsureControllerTypeFinder() => ControllerTypeFinder = new WindowsFormsControllerTypeFinder(ControlKeyFinder, DataContextFinder);
 

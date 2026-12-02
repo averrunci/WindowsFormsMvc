@@ -1,4 +1,4 @@
-﻿// Copyright (C) 2022 Fievus
+﻿// Copyright (C) 2022-2026 Fievus
 //
 // This software may be modified and distributed under the terms
 // of the MIT license.  See the LICENSE file for details.
@@ -13,7 +13,7 @@ namespace Charites.Windows.Forms;
 public class ContentControl : Control
 {
     /// <summary>
-    /// Gets or sets a default finder to find a type of a view that is associated with a content.
+    /// Gets or sets a default finder to find a type of view that is associated with a content.
     /// </summary>
     public static IContentViewTypeFinder DefaultContentViewTypeFinder { get; set; } = new ContentViewTypeFinder();
 
@@ -23,7 +23,7 @@ public class ContentControl : Control
     public static IWindowsFormsDataContextFinder DefaultDataContextFinder { get; set; } = new WindowsFormsDataContextFinder();
 
     /// <summary>
-    /// Gets or sets a type of a view that is associated with a content.
+    /// Gets or sets a type of view that is associated with a content.
     /// </summary>
     [Browsable(false)]
     [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
@@ -59,7 +59,7 @@ public class ContentControl : Control
     private object? content;
 
     /// <summary>
-    /// Gets or sets a finder to find a type of a view that is associated with a content.
+    /// Gets or sets a finder to find a type of view that is associated with a content.
     /// </summary>
     [Browsable(false)]
     [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
